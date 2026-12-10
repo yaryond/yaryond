@@ -11,10 +11,7 @@ with a background in industrial networks, real-time 3D and AI infrastructure.
 
 ### 🧭 Journey
 
-```
-SCADA & tunnel control  →  ISO / security consulting  →  DevOps & SysAdmin  →  Unreal Engine 5  →  Cloud & Platform
-        2022                        2022                     2023                   2024               2024 – now
-```
+`2022` SCADA & tunnel control → `2022` Security consulting → `2023` DevOps & SysAdmin → `2024` Unreal Engine 5 → `2024–now` Cloud & Platform
 
 | | What I worked on |
 |---|---|
@@ -46,7 +43,6 @@ Terraform → AWS EKS / kind → Argo CD · Kyverno · default-deny networking �
 
 <div align="center">
 
-<img height="160" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
 <img height="160" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
 
 </div>
