@@ -1,12 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Furkan+%F0%9F%91%8B;DevOps+%2F+Platform+Engineer;Kubernetes+%C2%B7+GitOps+%C2%B7+Zero+Trust" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B;DevOps+%2F+Platform+Engineer;Kubernetes+%C2%B7+GitOps+%C2%B7+Zero+Trust" alt="Typing SVG" />
 
 **Kubernetes · Helm · Terraform · GitOps · CI/CD · Python**
-📍 Remscheid, Germany
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/furkan-b-86b748210)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mfurkan.buelbuel@gmail.com)
+📍 Germany
 
 </div>
 
@@ -19,7 +16,6 @@ role:        Systems, Cloud & Infrastructure Engineer
 experience:  4+ years · DevOps · Linux · Cloud · IT Security
 focus:       [Kubernetes, GitOps, Platform Engineering, Zero Trust]
 background:  [OT / SCADA, Unreal Engine 5, AI infrastructure]
-languages:   [English, Turkish, German (learning)]
 open_to:     DevOps · Platform · DevSecOps · OT Security roles in Germany
 ```
 
@@ -51,11 +47,11 @@ A fintech-style microservice platform: infrastructure with **Terraform**, deploy
 
 | Period | Company | Role |
 |---|---|---|
-| 2024 – now | **Osool Gamma** · remote | Systems, Cloud & Infrastructure Engineer · Kubernetes, DevOps, AI infra |
-| 2024 | **Gamma Cities** | Unreal Engine 5 Developer · C++, Pixel Streaming |
-| 2023 – 2024 | **Gamma Universe** | DevOps & Systems Administrator |
-| 2022 – 2023 | **UESA S.p.A.** | ISO Consulting |
-| 2022 | **Hasmer / Karayolları** | IT Specialist · Tunnel control & SCADA |
+| 2024 – now | **Real-estate tokenization platform** · remote | Systems, Cloud & Infrastructure Engineer · Kubernetes, DevOps, AI infra |
+| 2024 | **Digital twin / 3D city startup** | Unreal Engine 5 Developer · C++, Pixel Streaming |
+| 2023 – 2024 | **Metaverse / Web3 company** | DevOps & Systems Administrator |
+| 2022 – 2023 | **Consulting company** | ISO Consulting |
+| 2022 | **Highway tunnel operations** | IT Specialist · Tunnel control & SCADA |
 
 ---
 
