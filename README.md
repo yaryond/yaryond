@@ -16,6 +16,7 @@ role:        Systems, Cloud & Infrastructure Engineer
 experience:  4+ years · DevOps · Linux · Cloud · IT Security
 focus:       [Kubernetes, GitOps, Platform Engineering, Zero Trust]
 background:  [OT / SCADA, Unreal Engine 5, AI infrastructure]
+languages:   [English, Turkish, German (learning)]
 open_to:     DevOps · Platform · DevSecOps · OT Security roles in Germany
 ```
 
@@ -33,9 +34,15 @@ open_to:     DevOps · Platform · DevSecOps · OT Security roles in Germany
 <td>
 
 #### 🏦 [fintech-k8s-platform](https://github.com/yaryond/fintech-k8s-platform)
-A fintech-style microservice platform: infrastructure with **Terraform**, deployed to **Kubernetes** with **Helm** and **GitOps**, plus CI/CD, security and monitoring.
+Security-first Kubernetes platform for fintech microservices (Finance, KYC, Ledger, Indexer).
+Terraform provisions **AWS EKS** (or a local **kind** cluster) and hands off to **Argo CD**; everything in the cluster comes from Git.
 
-`Terraform` `Kubernetes` `Helm` `GitOps` `CI/CD` `Prometheus` `Grafana`
+- 🔐 Default-deny NetworkPolicies, Pod Security `restricted`, **Kyverno** guardrails
+- 🗝️ No secrets in Terraform state: write-only secrets, **External Secrets** + EKS Pod Identity
+- 🌐 **Traefik** Gateway API + **cert-manager** TLS
+- ✅ CI: tflint, **checkov**, **Trivy**, kubeconform, Kyverno tests, GitHub OIDC (no AWS keys)
+
+`Terraform` `AWS EKS` `Argo CD` `Helm` `Kyverno` `External Secrets` `Traefik` `GitHub Actions`
 
 </td>
 </tr>
@@ -79,7 +86,11 @@ Hands-on experience with tunnel control systems (SCADA), where I worked on the i
 <img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws,cloudflare,linux,nginx" />
 
 **🔁 CI/CD & GitOps**<br>
-<img src="https://skillicons.dev/icons?i=gitlab,githubactions,git,github" />
+<img src="https://skillicons.dev/icons?i=gitlab,githubactions,git,github" /><br>
+<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
+<img src="https://img.shields.io/badge/Kyverno-1A73E8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aquasecurity&logoColor=white" />
 
 **📊 Monitoring & Data**<br>
 <img src="https://skillicons.dev/icons?i=prometheus,grafana,postgres" />
@@ -98,8 +109,8 @@ Hands-on experience with tunnel control systems (SCADA), where I worked on the i
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yaryond&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yaryond&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+<img height="165" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
 
 <img src="https://streak-stats.demolab.com?user=yaryond&theme=tokyonight&hide_border=true" />
 
